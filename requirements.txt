@@ -1,0 +1,6 @@
+pandas
+openpyxl
+python-docx
+extract-msg
+pymupdf
+pywin32; sys_platform == 'win32'

@@ -1,0 +1,12 @@
+# Configuración real (rutas, correos, cuentas): nunca se sube
+config.py
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Lo que generan las herramientas al correr
+error_*.txt
+*.log
+_respaldos/
